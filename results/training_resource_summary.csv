@@ -1,0 +1,6 @@
+﻿id,median_observed_train_images_per_second,peak_allocated_cuda_bytes,observed_main_loop_seconds,scope
+A01_cnn,10032.484155474809,194765312.0,264.70170205738395,Shared GPU training; observed throughput is not isolated hardware performance
+A02_resnet,4573.434732203345,457217536.0,600.5762737430632,Shared GPU training; observed throughput is not isolated hardware performance
+A03_mobile,2589.604439281903,253452288.0,995.4378701569512,Shared GPU training; observed throughput is not isolated hardware performance
+F00_baseline,4581.433837463306,457217536.0,1768.8525727046654,Shared GPU training; observed throughput is not isolated hardware performance
+F02_combination,1508.9161618259984,747785728.0,5630.754124159925,Shared GPU training; observed throughput is not isolated hardware performance

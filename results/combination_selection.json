@@ -1,0 +1,14 @@
+{
+  "basis": "validation only",
+  "best_single": "C_basic_randaugment",
+  "attention_source": "B_cbam",
+  "augmentation_source": "C_basic_randaugment",
+  "loss_source": "D_smooth",
+  "schedule_source": "E_warmup",
+  "configs": [
+    "configs/confirm/F00_baseline.json",
+    "configs/confirm/F01_best_single.json",
+    "configs/confirm/F02_combination.json"
+  ],
+  "note": "Combination must be tested; individual gains are not assumed additive."
+}

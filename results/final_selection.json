@@ -1,0 +1,28 @@
+{
+  "basis": "validation-only refinement after complete ablation; prior selection retained",
+  "selected_run": "G_ce_loss",
+  "validation_accuracy": 0.96,
+  "configs": [
+    "configs/repeat/R_baseline_seed43.json",
+    "configs/repeat/R_final_seed43.json",
+    "configs/repeat/R_baseline_seed44.json",
+    "configs/repeat/R_final_seed44.json",
+    "configs/repeat/R_baseline_seed45.json",
+    "configs/repeat/R_final_seed45.json",
+    "configs/ablation/G_no_attention.json",
+    "configs/ablation/G_basic_augmentation.json",
+    "configs/ablation/G_ce_loss.json",
+    "configs/ablation/G_no_ema.json",
+    "configs/ablation/G_constant_lr.json",
+    "configs/distillation/I_student_standalone.json",
+    "configs/distillation/I_student_kd.json",
+    "configs/wall_clock/M_time_baseline.json",
+    "configs/wall_clock/M_time_final.json"
+  ],
+  "skipped_duplicate_ablations": [],
+  "wall_clock_budget_seconds": 1902,
+  "wall_clock_budget_basis": "Exclusive-GPU ResNet pilot mean stable epoch time × 180, fixed before timed runs",
+  "uncertainty_policy": "Seeds43/44/45 provide confirmation; seed42 was used for selection.",
+  "ablation_reference": "F02_combination",
+  "selection_amendment": "results/selection_amendment.json"
+}

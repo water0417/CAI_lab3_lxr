@@ -1,0 +1,26 @@
+{
+  "shape_and_dtype_checks": "passed",
+  "label_checks": "passed",
+  "source_index_disjoint": true,
+  "development_duplicate_image_groups": 0,
+  "development_duplicate_excess_images": 0,
+  "exact_image_overlap_between_development_splits": [
+    {
+      "split_a": "train",
+      "split_b": "validation",
+      "shared_unique_image_hashes": 0
+    },
+    {
+      "split_a": "train",
+      "split_b": "calibration",
+      "shared_unique_image_hashes": 0
+    },
+    {
+      "split_a": "validation",
+      "split_b": "calibration",
+      "shared_unique_image_hashes": 0
+    }
+  ],
+  "official_train_test_shared_image_hashes": 0,
+  "policy": "Audit only; no changes based on test outcomes. Near duplicates not measured by exact hash."
+}

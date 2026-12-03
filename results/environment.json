@@ -1,0 +1,15 @@
+{
+  "recorded_at": "2026-12-01T23:39:47.782700+08:00",
+  "python": "3.10.8 (main, Nov 24 2022, 14:13:03) [GCC 11.2.0]",
+  "platform": "Linux-5.15.0-78-generic-x86_64-with-glibc2.35",
+  "cpu": "x86_64",
+  "logical_cpus": 128,
+  "torch": "2.1.2+cu118",
+  "torchvision": "0.16.2+cu118",
+  "numpy": "1.26.4",
+  "cuda_build": "11.8",
+  "cuda_available": true,
+  "cuda_devices": [
+    "NVIDIA GeForce RTX 4090"
+  ]
+}

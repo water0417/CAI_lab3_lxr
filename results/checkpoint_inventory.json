@@ -1,0 +1,902 @@
+[
+  {
+    "run_id": "A01_cnn",
+    "path": "runs/A01_cnn/checkpoints/best.pt",
+    "bytes": 4614054,
+    "sha256": "9a69990957e37669e62b638736754e75323e2f65589116c82dfb24d0b0ea22bf"
+  },
+  {
+    "run_id": "A01_cnn",
+    "path": "runs/A01_cnn/checkpoints/last.pt",
+    "bytes": 9246946,
+    "sha256": "23d64044ede372c0ff5d8e113b02874df01cd98db0987957d0a561dc1673cd8d"
+  },
+  {
+    "run_id": "A02_resnet",
+    "path": "runs/A02_resnet/checkpoints/best.pt",
+    "bytes": 44768580,
+    "sha256": "b8270419369add62341f25cd6024c320c914fc575772e0e4ea58f4d26771cbb4"
+  },
+  {
+    "run_id": "A02_resnet",
+    "path": "runs/A02_resnet/checkpoints/last.pt",
+    "bytes": 89511620,
+    "sha256": "f9ce3e76c79056c70978838f271bd1725ae9d589109b8da4558e1e8a0f17e732"
+  },
+  {
+    "run_id": "A03_mobile",
+    "path": "runs/A03_mobile/checkpoints/best.pt",
+    "bytes": 6235874,
+    "sha256": "5fdc300f3e0931f23ba36a7b48718522b900b1095e94e27cfb78922eeb8cb36e"
+  },
+  {
+    "run_id": "A03_mobile",
+    "path": "runs/A03_mobile/checkpoints/last.pt",
+    "bytes": 12414866,
+    "sha256": "fb39c3c65276d45e1ff12a9dcca091215b44c1b20340fb489f988e544590be32"
+  },
+  {
+    "run_id": "A04_transfer_scratch_32",
+    "path": "runs/A04_transfer_scratch_32/checkpoints/best.pt",
+    "bytes": 44799364,
+    "sha256": "f42703bbf6556596cf2c50ee270e3020a182b12954eed6bb143186002a870b75"
+  },
+  {
+    "run_id": "A04_transfer_scratch_32",
+    "path": "runs/A04_transfer_scratch_32/checkpoints/last.pt",
+    "bytes": 89572996,
+    "sha256": "1e17241d6c212197396c5ead048832b1db6636ced89728d2aa8bd40f75f83709"
+  },
+  {
+    "run_id": "A04_transfer_scratch_96",
+    "path": "runs/A04_transfer_scratch_96/checkpoints/best.pt",
+    "bytes": 44799364,
+    "sha256": "9bf9135eca19edb001821403976c52b06bc587e4a9676d0b9582b6d1ec5fbeb8"
+  },
+  {
+    "run_id": "A04_transfer_scratch_96",
+    "path": "runs/A04_transfer_scratch_96/checkpoints/last.pt",
+    "bytes": 89573124,
+    "sha256": "11782e550fb97f61a997c89f4d19122cbedeb671c098aa939756e76e657e8ad5"
+  },
+  {
+    "run_id": "A05_transfer_pretrained_32",
+    "path": "runs/A05_transfer_pretrained_32/checkpoints/best.pt",
+    "bytes": 44799428,
+    "sha256": "d1f4add690f744522d3b76402f07b8d6dddf4d584e303bf5ac067c407ae21392"
+  },
+  {
+    "run_id": "A05_transfer_pretrained_32",
+    "path": "runs/A05_transfer_pretrained_32/checkpoints/last.pt",
+    "bytes": 89573060,
+    "sha256": "948dc872c2b4b350f3e952a660e5ba36f0b5e4fea10a1bb5f8e2dc01a99bb38c"
+  },
+  {
+    "run_id": "A05_transfer_pretrained_96",
+    "path": "runs/A05_transfer_pretrained_96/checkpoints/best.pt",
+    "bytes": 44799428,
+    "sha256": "62af72337b99cdd7ca9d896edbc610d367e8eb3d9cbc939ce26c18688cf568b3"
+  },
+  {
+    "run_id": "A05_transfer_pretrained_96",
+    "path": "runs/A05_transfer_pretrained_96/checkpoints/last.pt",
+    "bytes": 89573124,
+    "sha256": "90787f2f5191f66d329ffec079c53b23cc64aff378113e1e10363542c3afa5e6"
+  },
+  {
+    "run_id": "A06_mobile_transfer_scratch",
+    "path": "runs/A06_mobile_transfer_scratch/checkpoints/best.pt",
+    "bytes": 6235938,
+    "sha256": "c31b1f01d13d23929488b4324c8a1e930d3f78bf290d7bd33a0ace30c2af7d13"
+  },
+  {
+    "run_id": "A06_mobile_transfer_scratch",
+    "path": "runs/A06_mobile_transfer_scratch/checkpoints/last.pt",
+    "bytes": 12414802,
+    "sha256": "e2e284f37be2aa4056de7c428cf887d686258d623574e9779ac5de3b21485533"
+  },
+  {
+    "run_id": "A07_mobile_pretrained",
+    "path": "runs/A07_mobile_pretrained/checkpoints/best.pt",
+    "bytes": 6235938,
+    "sha256": "d5528a38b0725fce9d7843f2d4e4961b73470cbda5ca4b34b0ec9c22707a1722"
+  },
+  {
+    "run_id": "A07_mobile_pretrained",
+    "path": "runs/A07_mobile_pretrained/checkpoints/last.pt",
+    "bytes": 12414802,
+    "sha256": "a687d63c76ffc75b7c18989bb5ef485c15bdd0c642b228f170c5d7face1d5122"
+  },
+  {
+    "run_id": "B_cbam",
+    "path": "runs/B_cbam/checkpoints/best.pt",
+    "bytes": 45141244,
+    "sha256": "5243eda67aef4822194611d16df81441eec9539a330d15892b46d0c21e3d31b9"
+  },
+  {
+    "run_id": "B_cbam",
+    "path": "runs/B_cbam/checkpoints/last.pt",
+    "bytes": 90253748,
+    "sha256": "9b494df4d88134b18f39d3ef9bc17ee1f18695f53538c1dcbab866a8c52a1188"
+  },
+  {
+    "run_id": "B_se",
+    "path": "runs/B_se/checkpoints/best.pt",
+    "bytes": 45135908,
+    "sha256": "f97aaa2809c65cb7fe4c453f2dc8a63ced2746a13c7a44c63f950cee6025f1c9"
+  },
+  {
+    "run_id": "B_se",
+    "path": "runs/B_se/checkpoints/last.pt",
+    "bytes": 90242884,
+    "sha256": "22e31888ae10f495630b67914d1e3b3b2aed65d8be76589cd8008a1fb742c16a"
+  },
+  {
+    "run_id": "C_basic_cutmix",
+    "path": "runs/C_basic_cutmix/checkpoints/best.pt",
+    "bytes": 44768644,
+    "sha256": "08f8a33413f075c230b6c4c6659a1ba17964fcbdbe99d706c951a203618793ba"
+  },
+  {
+    "run_id": "C_basic_cutmix",
+    "path": "runs/C_basic_cutmix/checkpoints/last.pt",
+    "bytes": 89511620,
+    "sha256": "f8306036106c2c231c85da0a420e4f74dfaa4d1a3426638d18d9b1dc6f2edbeb"
+  },
+  {
+    "run_id": "C_basic_erasing",
+    "path": "runs/C_basic_erasing/checkpoints/best.pt",
+    "bytes": 44768644,
+    "sha256": "e1facccdfe43bed7236f8684d57b5805f5ac03bb5b75c46c9df99d9d6d58d917"
+  },
+  {
+    "run_id": "C_basic_erasing",
+    "path": "runs/C_basic_erasing/checkpoints/last.pt",
+    "bytes": 89511620,
+    "sha256": "befeb3625e0be49abddb4bf8fb6d7f2270646ce44c559d9e073e805d5b54c7a1"
+  },
+  {
+    "run_id": "C_basic_mixup",
+    "path": "runs/C_basic_mixup/checkpoints/best.pt",
+    "bytes": 44768644,
+    "sha256": "9771f3de9f40eff9aac31b1505d2de70304be6a4cb058476ac70b96fa8c1cde1"
+  },
+  {
+    "run_id": "C_basic_mixup",
+    "path": "runs/C_basic_mixup/checkpoints/last.pt",
+    "bytes": 89511620,
+    "sha256": "7f4b87ab23d35dd2d8612ed1114fe709dca1eae8e6e03511b1059b43a4c6de43"
+  },
+  {
+    "run_id": "C_basic_randaugment",
+    "path": "runs/C_basic_randaugment/checkpoints/best.pt",
+    "bytes": 44768644,
+    "sha256": "2a14d75302a91f370fe0b4f6508219165110921b65824bc03f7aa47aab143e3f"
+  },
+  {
+    "run_id": "C_basic_randaugment",
+    "path": "runs/C_basic_randaugment/checkpoints/last.pt",
+    "bytes": 89511620,
+    "sha256": "a8ff33279850374be9fe488267c3a6a5dc9b7d663759d07fe48b90e203edbdfe"
+  },
+  {
+    "run_id": "C_mixup_alpha04",
+    "path": "runs/C_mixup_alpha04/checkpoints/best.pt",
+    "bytes": 44768644,
+    "sha256": "6f8f10c45b4577ec4d9d38e04ce1ac7f587dfc5771cc514273fbc66ca6522d07"
+  },
+  {
+    "run_id": "C_mixup_alpha04",
+    "path": "runs/C_mixup_alpha04/checkpoints/last.pt",
+    "bytes": 89511684,
+    "sha256": "1f32c0089061080304829a953673f1caac26e6788f137386050d3e42c7279805"
+  },
+  {
+    "run_id": "C_none",
+    "path": "runs/C_none/checkpoints/best.pt",
+    "bytes": 44768580,
+    "sha256": "a5da35ef22ab8123b9cf6939302e69feb4069f037af6e1239023897100b52143"
+  },
+  {
+    "run_id": "C_none",
+    "path": "runs/C_none/checkpoints/last.pt",
+    "bytes": 89511620,
+    "sha256": "cf0d024995162254cef600af277d1b50b7c5b386028d7924aa305d5e2e82cea4"
+  },
+  {
+    "run_id": "C_randaugment_m5",
+    "path": "runs/C_randaugment_m5/checkpoints/best.pt",
+    "bytes": 44768644,
+    "sha256": "354cbf1bfacd14640adb6b60b9769eb367607c6d18658f00ba19dae954e859d3"
+  },
+  {
+    "run_id": "C_randaugment_m5",
+    "path": "runs/C_randaugment_m5/checkpoints/last.pt",
+    "bytes": 89511684,
+    "sha256": "44117b6e1154053b139a428b5be504b32f2a30ec7a96e7b8185da628e671f3a3"
+  },
+  {
+    "run_id": "D_focal",
+    "path": "runs/D_focal/checkpoints/best.pt",
+    "bytes": 44768580,
+    "sha256": "7c9b5dd09401b553d21403f3fe3b282551688c519592a05e5c6e17a30c61e477"
+  },
+  {
+    "run_id": "D_focal",
+    "path": "runs/D_focal/checkpoints/last.pt",
+    "bytes": 89511620,
+    "sha256": "6d8a658c849b91bf6aca9aa55a2dcebfea09d92b1da442803ab919ddfa446acd"
+  },
+  {
+    "run_id": "D_smooth",
+    "path": "runs/D_smooth/checkpoints/best.pt",
+    "bytes": 44768580,
+    "sha256": "2646e7b038722cf7d0c129b049efad8e5c0151d950a6ff302b1852e8d3b9dac2"
+  },
+  {
+    "run_id": "D_smooth",
+    "path": "runs/D_smooth/checkpoints/last.pt",
+    "bytes": 89511620,
+    "sha256": "5bc93adb5ab8cd8587d8ebc2d4e72b26ab4440807e98bf9ba2641884fb84b231"
+  },
+  {
+    "run_id": "E_constant",
+    "path": "runs/E_constant/checkpoints/best.pt",
+    "bytes": 44768580,
+    "sha256": "a9539d5d11bb07280ccd4f5f717d12add5ab2e2848723e7039315714de32436b"
+  },
+  {
+    "run_id": "E_constant",
+    "path": "runs/E_constant/checkpoints/last.pt",
+    "bytes": 89504580,
+    "sha256": "690aadb7f65dd8dca4db7ebd28448cb60847dacab0cce9f4fcd8325b91160977"
+  },
+  {
+    "run_id": "E_earlystop",
+    "path": "runs/E_earlystop/checkpoints/best.pt",
+    "bytes": 44768580,
+    "sha256": "4f2710d39faaaa9adc47cde1f9b8c3501c55079f4b3751aa14aabc9bde4a668a"
+  },
+  {
+    "run_id": "E_earlystop",
+    "path": "runs/E_earlystop/checkpoints/last.pt",
+    "bytes": 89511620,
+    "sha256": "fb3abe2f44e1054a78139d7a9c79a178941efea77fa67333867e63508efbbf69"
+  },
+  {
+    "run_id": "E_ema",
+    "path": "runs/E_ema/checkpoints/best.pt",
+    "bytes": 44768580,
+    "sha256": "115ef2bd767a550d51804063bac70d9fb235c1dd9b580aea0392735e5440f7ae"
+  },
+  {
+    "run_id": "E_ema",
+    "path": "runs/E_ema/checkpoints/last.pt",
+    "bytes": 134279906,
+    "sha256": "37b0b3fc7c69655b986bfe0f476f94fc8be53a9f916b418dcf9672667e6bda28"
+  },
+  {
+    "run_id": "E_fp32",
+    "path": "runs/E_fp32/checkpoints/best.pt",
+    "bytes": 44768580,
+    "sha256": "82ea606a48e21a0dcf226d55145c6fa6a2d8241913885d6189893717280b61dd"
+  },
+  {
+    "run_id": "E_fp32",
+    "path": "runs/E_fp32/checkpoints/last.pt",
+    "bytes": 89511492,
+    "sha256": "4367aea83402291e4e7c9e5d13b546b6c9262bad5e3ad03f649436e27b9117a3"
+  },
+  {
+    "run_id": "E_warmup",
+    "path": "runs/E_warmup/checkpoints/best.pt",
+    "bytes": 44768580,
+    "sha256": "c73d742320cbe3b1787d87fd95329cbceea5ff3c3ddfa4306c0c1c8010428bb1"
+  },
+  {
+    "run_id": "E_warmup",
+    "path": "runs/E_warmup/checkpoints/last.pt",
+    "bytes": 89511044,
+    "sha256": "0fa6172519dda2dc113d66f93610207992a635cca2d8cc10bc84a1c60f3afd96"
+  },
+  {
+    "run_id": "F00_baseline",
+    "path": "runs/F00_baseline/checkpoints/best.pt",
+    "bytes": 44768580,
+    "sha256": "75d8478710806c80e4ee1e8c9289fbf3f99df573b94365636e0383b9a2f51ab7"
+  },
+  {
+    "run_id": "F00_baseline",
+    "path": "runs/F00_baseline/checkpoints/last.pt",
+    "bytes": 89547460,
+    "sha256": "fe621928e2e1f5c1955d2466fd33e8b26af80e38dbf1b5e15d13eddf6ee36533"
+  },
+  {
+    "run_id": "F01_best_single",
+    "path": "runs/F01_best_single/checkpoints/best.pt",
+    "bytes": 44768644,
+    "sha256": "0325775779d865224062d455547c599111578aec91e6548f1854a7436b546997"
+  },
+  {
+    "run_id": "F01_best_single",
+    "path": "runs/F01_best_single/checkpoints/last.pt",
+    "bytes": 89547460,
+    "sha256": "337b26fec72a8d1731b1c522444b214ce22e389d9fbc120aa402ed73940fd0bd"
+  },
+  {
+    "run_id": "F02_combination",
+    "path": "runs/F02_combination/checkpoints/best.pt",
+    "bytes": 45141308,
+    "sha256": "722b6a6d3de3f3f0b5defdeced583b12e2d9d7f1d19a84d91239ef86e8d56ce5"
+  },
+  {
+    "run_id": "F02_combination",
+    "path": "runs/F02_combination/checkpoints/last.pt",
+    "bytes": 135430858,
+    "sha256": "fa125ea4205bbe35d2d2f9cda044e1ab9365f3954e924798fbb56f25f8d2b92e"
+  },
+  {
+    "run_id": "F_cutmix_smooth",
+    "path": "runs/F_cutmix_smooth/checkpoints/best.pt",
+    "bytes": 44768644,
+    "sha256": "e8d26b4218cf7b8aa8666583bb4f2c90a20630c619b477eef41dd1198e5be62d"
+  },
+  {
+    "run_id": "F_cutmix_smooth",
+    "path": "runs/F_cutmix_smooth/checkpoints/last.pt",
+    "bytes": 89511684,
+    "sha256": "457253b23d209f4a63d1ab9c838a3fef01c6f73657b691157e9da3a694fecb38"
+  },
+  {
+    "run_id": "G_basic_augmentation",
+    "path": "runs/G_basic_augmentation/checkpoints/best.pt",
+    "bytes": 45141308,
+    "sha256": "27b6e3501efd2e8e77134290f2a16ee5c0761f5dde21c5e18b2618ab5bc8466d"
+  },
+  {
+    "run_id": "G_basic_augmentation",
+    "path": "runs/G_basic_augmentation/checkpoints/last.pt",
+    "bytes": 135430858,
+    "sha256": "4a9d2a49e5faef9cbff8bee30bbc0bc8c06bc40c5ef4fb9bc03bae10b01877f2"
+  },
+  {
+    "run_id": "G_ce_loss",
+    "path": "runs/G_ce_loss/checkpoints/best.pt",
+    "bytes": 45141308,
+    "sha256": "93e179dc6a0ad956f4eaf66fad2370baae13f689fe78eed3df5dfd72bdf7f87d"
+  },
+  {
+    "run_id": "G_ce_loss",
+    "path": "runs/G_ce_loss/checkpoints/last.pt",
+    "bytes": 135430794,
+    "sha256": "1376d098a12abdb6931e2726b67b86f5ad9220e4d7d06ffe0b3d58b82abdde1a"
+  },
+  {
+    "run_id": "G_constant_lr",
+    "path": "runs/G_constant_lr/checkpoints/best.pt",
+    "bytes": 45141308,
+    "sha256": "95736ad6fe65e284baf3f283985be01ad6538b2d60de884f52a9926f320ee8ba"
+  },
+  {
+    "run_id": "G_constant_lr",
+    "path": "runs/G_constant_lr/checkpoints/last.pt",
+    "bytes": 135410826,
+    "sha256": "576a00bb53b475c2b997c606e81f9ba99f38e59e3ac15da7be7366c44500df8e"
+  },
+  {
+    "run_id": "G_no_attention",
+    "path": "runs/G_no_attention/checkpoints/best.pt",
+    "bytes": 44768644,
+    "sha256": "f65fcdb1d5a63a9d15183aff0f9ffca6926dcf450073b3d08ee25c6047402c60"
+  },
+  {
+    "run_id": "G_no_attention",
+    "path": "runs/G_no_attention/checkpoints/last.pt",
+    "bytes": 134316066,
+    "sha256": "bc426013f9deccb0b42467a566f55d88e0f81266884c4b6d5e29f7035ab9d4f3"
+  },
+  {
+    "run_id": "G_no_ema",
+    "path": "runs/G_no_ema/checkpoints/best.pt",
+    "bytes": 45141308,
+    "sha256": "7a98740025fd921f907ef04c02c7158763ef56d70ee2ed6c6d9e6eafd6d866b1"
+  },
+  {
+    "run_id": "G_no_ema",
+    "path": "runs/G_no_ema/checkpoints/last.pt",
+    "bytes": 90288948,
+    "sha256": "c4aa846813c9df12086744ade2cf6b61366b142519f15d31baec2ca561a6b102"
+  },
+  {
+    "run_id": "H_search_lr0.03_wd0.0001",
+    "path": "runs/H_search_lr0.03_wd0.0001/checkpoints/best.pt",
+    "bytes": 44768580,
+    "sha256": "d33d64b3896d0171529f245befcfe3ae343afbfac709582d9a17825d4d6b0cac"
+  },
+  {
+    "run_id": "H_search_lr0.03_wd0.0001",
+    "path": "runs/H_search_lr0.03_wd0.0001/checkpoints/last.pt",
+    "bytes": 89499652,
+    "sha256": "59cfd870d62fee94700b1ada8b2b166e87e38a9a32cafd2600543b139c1349c9"
+  },
+  {
+    "run_id": "H_search_lr0.03_wd0.0005",
+    "path": "runs/H_search_lr0.03_wd0.0005/checkpoints/best.pt",
+    "bytes": 44768580,
+    "sha256": "43a8e524c03ea8663cbc9c50519a581047b3760e28b970034dbcb85618da42da"
+  },
+  {
+    "run_id": "H_search_lr0.03_wd0.0005",
+    "path": "runs/H_search_lr0.03_wd0.0005/checkpoints/last.pt",
+    "bytes": 89499652,
+    "sha256": "92861bfa79f43a15d18b41b71da91159fa94bb567e7825011f251b44c3cb22b9"
+  },
+  {
+    "run_id": "H_search_lr0.1_wd0.0001",
+    "path": "runs/H_search_lr0.1_wd0.0001/checkpoints/best.pt",
+    "bytes": 44768580,
+    "sha256": "9c22d9fe16f1689bcec8db70cc5cdee0167870edc2b41099debf0b7d1620de33"
+  },
+  {
+    "run_id": "H_search_lr0.1_wd0.0001",
+    "path": "runs/H_search_lr0.1_wd0.0001/checkpoints/last.pt",
+    "bytes": 89499652,
+    "sha256": "9308af97beccf46f7f1971a3bbd66dc3db2afe0da82a9e7ad6ba46726585dca2"
+  },
+  {
+    "run_id": "H_search_lr0.1_wd0.0005",
+    "path": "runs/H_search_lr0.1_wd0.0005/checkpoints/best.pt",
+    "bytes": 44768580,
+    "sha256": "5fbe962758a7c3c7bfe79a19888d9dc2c038b6b24b80af4750a6331b267b8c27"
+  },
+  {
+    "run_id": "H_search_lr0.1_wd0.0005",
+    "path": "runs/H_search_lr0.1_wd0.0005/checkpoints/last.pt",
+    "bytes": 89499652,
+    "sha256": "b4faf2e385b23649c366b8a11237be441c82fed47bfe9b610d0f86903d030386"
+  },
+  {
+    "run_id": "I_student_kd",
+    "path": "runs/I_student_kd/checkpoints/best.pt",
+    "bytes": 6236002,
+    "sha256": "815b75075a7a806ad60c262f383985b22ae4a07ea4c1a3dd8133a68bb8e78e38"
+  },
+  {
+    "run_id": "I_student_kd",
+    "path": "runs/I_student_kd/checkpoints/last.pt",
+    "bytes": 12450834,
+    "sha256": "f49654a070a22b7bab1ffc464f03ee1082917dedbf60d2b2c8d54c121782161b"
+  },
+  {
+    "run_id": "I_student_standalone",
+    "path": "runs/I_student_standalone/checkpoints/best.pt",
+    "bytes": 6235874,
+    "sha256": "fffba09dc63cbc3741a6adbdad24da50f2cee861f1fa0ebe34507367ef8d8f00"
+  },
+  {
+    "run_id": "I_student_standalone",
+    "path": "runs/I_student_standalone/checkpoints/last.pt",
+    "bytes": 12450706,
+    "sha256": "6dc101f91584a99ed5ee729b5965e2714c50d6a26393c09ab228f6d7bbd97b4f"
+  },
+  {
+    "run_id": "J_data_aug_10",
+    "path": "runs/J_data_aug_10/checkpoints/best.pt",
+    "bytes": 44799428,
+    "sha256": "adb75bfea8c6e073d27c2abc7aec9eac1d419fd0222396dfeb57a21042fa6f7a"
+  },
+  {
+    "run_id": "J_data_aug_10",
+    "path": "runs/J_data_aug_10/checkpoints/last.pt",
+    "bytes": 89573124,
+    "sha256": "0c3fe3beeb72e4dea3e97e1e8508627aad24a7914f8f464b996eff81c35ccf15"
+  },
+  {
+    "run_id": "J_data_aug_100",
+    "path": "runs/J_data_aug_100/checkpoints/best.pt",
+    "bytes": 44799428,
+    "sha256": "89282e680726832a201f5bd8b313aec1e244cb5d5952c5c412228262f45a4a9d"
+  },
+  {
+    "run_id": "J_data_aug_100",
+    "path": "runs/J_data_aug_100/checkpoints/last.pt",
+    "bytes": 89573060,
+    "sha256": "0e1bfaefab5639df75dff802c63b0f978229671b10e06ce2c1cf12aae871c4e6"
+  },
+  {
+    "run_id": "J_data_aug_25",
+    "path": "runs/J_data_aug_25/checkpoints/best.pt",
+    "bytes": 44799428,
+    "sha256": "4edb3e4112eee47ecf5bb66e2e32ba00163cd60fc5a188ad3f51aaa9decae35d"
+  },
+  {
+    "run_id": "J_data_aug_25",
+    "path": "runs/J_data_aug_25/checkpoints/last.pt",
+    "bytes": 89573060,
+    "sha256": "61279cd411befaf4658b8649c9161deaaa406926dfe647a4cf828390c9221002"
+  },
+  {
+    "run_id": "J_data_aug_50",
+    "path": "runs/J_data_aug_50/checkpoints/best.pt",
+    "bytes": 44799428,
+    "sha256": "6b2d0b3d6e9563fc556889e93989ca7048f07fe9bfbae2ebf52098852cb8e5ff"
+  },
+  {
+    "run_id": "J_data_aug_50",
+    "path": "runs/J_data_aug_50/checkpoints/last.pt",
+    "bytes": 89573060,
+    "sha256": "f2aaeab502738a583e3257f1d1b2cd384e8d2f18c9a9331e5d2dc1d68e90ae23"
+  },
+  {
+    "run_id": "J_data_pretrained_10",
+    "path": "runs/J_data_pretrained_10/checkpoints/best.pt",
+    "bytes": 44799428,
+    "sha256": "7758c5fbf329fd11b82b84a22abd825b5af7fe251671c92fffe56179de546ca9"
+  },
+  {
+    "run_id": "J_data_pretrained_10",
+    "path": "runs/J_data_pretrained_10/checkpoints/last.pt",
+    "bytes": 89573060,
+    "sha256": "8285fbbebffcf1044703dc05c6983f41093363a856ef41de72d4653a3eca2ffb"
+  },
+  {
+    "run_id": "J_data_pretrained_25",
+    "path": "runs/J_data_pretrained_25/checkpoints/best.pt",
+    "bytes": 44799428,
+    "sha256": "fa47925608728dbf0e582047ee3ec8fd858104afd9b624f71c2912143d030595"
+  },
+  {
+    "run_id": "J_data_pretrained_25",
+    "path": "runs/J_data_pretrained_25/checkpoints/last.pt",
+    "bytes": 89573060,
+    "sha256": "b59860ab33a20148d2062c52fc2dc8d2b916d8dc1be8821f8688ae208db18db3"
+  },
+  {
+    "run_id": "J_data_pretrained_50",
+    "path": "runs/J_data_pretrained_50/checkpoints/best.pt",
+    "bytes": 44799428,
+    "sha256": "3b3d1c05fc6a1ae5e54eff2600ec15962ecf6634715f897096e213f13485d910"
+  },
+  {
+    "run_id": "J_data_pretrained_50",
+    "path": "runs/J_data_pretrained_50/checkpoints/last.pt",
+    "bytes": 89573060,
+    "sha256": "5027ba5223735f9da95c57e84f46322fd9bf9962afe3ddea112f0a3ff130ff7f"
+  },
+  {
+    "run_id": "J_data_scratch_10",
+    "path": "runs/J_data_scratch_10/checkpoints/best.pt",
+    "bytes": 44799428,
+    "sha256": "d0374cb9873d8a5a26c78393f3cf3f15a1c949c9acb1f1cfe56c3b692c8df397"
+  },
+  {
+    "run_id": "J_data_scratch_10",
+    "path": "runs/J_data_scratch_10/checkpoints/last.pt",
+    "bytes": 89572996,
+    "sha256": "226565ce71e4968f01a3f8ff01d2c31207445d27050ccd5ad28438ab5288b3c3"
+  },
+  {
+    "run_id": "J_data_scratch_25",
+    "path": "runs/J_data_scratch_25/checkpoints/best.pt",
+    "bytes": 44799428,
+    "sha256": "446d82bbf0e912868a0583f9292ac568865636ccdc694819b5aeb554e960b8f2"
+  },
+  {
+    "run_id": "J_data_scratch_25",
+    "path": "runs/J_data_scratch_25/checkpoints/last.pt",
+    "bytes": 89572996,
+    "sha256": "37c4f62897b5b391e6304dd734464c36cb0d3151b327deb789929d8aad6b4452"
+  },
+  {
+    "run_id": "J_data_scratch_50",
+    "path": "runs/J_data_scratch_50/checkpoints/best.pt",
+    "bytes": 44799428,
+    "sha256": "ead3c07b4f42b29a404b75f23cf587b6880811bf6da89273331fe74556247868"
+  },
+  {
+    "run_id": "J_data_scratch_50",
+    "path": "runs/J_data_scratch_50/checkpoints/last.pt",
+    "bytes": 89572996,
+    "sha256": "959c496c1307b210b6e6f98b325f57944ac97f30d480bf847ef1c4f40d1a1012"
+  },
+  {
+    "run_id": "K_longtail_ce",
+    "path": "runs/K_longtail_ce/checkpoints/best.pt",
+    "bytes": 44768644,
+    "sha256": "537b0e7a05c69db1a8e8bbe544f71321255ea607ced0ce2378e7d3d6e511b411"
+  },
+  {
+    "run_id": "K_longtail_ce",
+    "path": "runs/K_longtail_ce/checkpoints/last.pt",
+    "bytes": 89511620,
+    "sha256": "e600a59fe4671de11a8530bbec67974c4b9b139473ccabd8fe417f04207140ee"
+  },
+  {
+    "run_id": "K_longtail_focal",
+    "path": "runs/K_longtail_focal/checkpoints/best.pt",
+    "bytes": 44768644,
+    "sha256": "f5a0506cc31e2f3a486572acfef18b7da4e57ea4418703423558db2f30761471"
+  },
+  {
+    "run_id": "K_longtail_focal",
+    "path": "runs/K_longtail_focal/checkpoints/last.pt",
+    "bytes": 89511684,
+    "sha256": "e34481f66d8dc7aabeb63949ef3257c1267fee88f00c940e76a10a632a94cdb4"
+  },
+  {
+    "run_id": "K_longtail_weighted",
+    "path": "runs/K_longtail_weighted/checkpoints/best.pt",
+    "bytes": 44768644,
+    "sha256": "3467e6ea75d2d549a4eccf97d45f6bb19b3365d3e961c2c09d340e92c0447278"
+  },
+  {
+    "run_id": "K_longtail_weighted",
+    "path": "runs/K_longtail_weighted/checkpoints/last.pt",
+    "bytes": 89511684,
+    "sha256": "d5bdf7a8a9da86725d8621bb2691fea8a22e89565f7bb08c797dc087e567b341"
+  },
+  {
+    "run_id": "L_noise10_ce",
+    "path": "runs/L_noise10_ce/checkpoints/best.pt",
+    "bytes": 44768580,
+    "sha256": "99d33b5dc7ad6743ee6de48135e6d0a7636bfdcd8cded9525927a992fbb4461d"
+  },
+  {
+    "run_id": "L_noise10_ce",
+    "path": "runs/L_noise10_ce/checkpoints/last.pt",
+    "bytes": 89511620,
+    "sha256": "62728dd66665da94b9a6bc824c01c5f2c0ac82c489ee006f18988ce93046bae9"
+  },
+  {
+    "run_id": "L_noise10_cutmix",
+    "path": "runs/L_noise10_cutmix/checkpoints/best.pt",
+    "bytes": 44768644,
+    "sha256": "1b08bbcbc0577c8a8f4d53bf2e2ac343791e093cff89e06218b7df001bd8acff"
+  },
+  {
+    "run_id": "L_noise10_cutmix",
+    "path": "runs/L_noise10_cutmix/checkpoints/last.pt",
+    "bytes": 89511684,
+    "sha256": "9ab4097fba59f7708a9009bfd5f96a418876955724efcf0004e214ccad591bbd"
+  },
+  {
+    "run_id": "L_noise10_earlystop",
+    "path": "runs/L_noise10_earlystop/checkpoints/best.pt",
+    "bytes": 44768644,
+    "sha256": "b0177a4a5cbe01cd19936f436be0fe98c1926203e62263bea4cb8b934cb15ea4"
+  },
+  {
+    "run_id": "L_noise10_earlystop",
+    "path": "runs/L_noise10_earlystop/checkpoints/last.pt",
+    "bytes": 89511620,
+    "sha256": "a4145be8f8fc37ed1e7b11becf4fe9bdfd8174e0a04a280caee46d28f348c64e"
+  },
+  {
+    "run_id": "L_noise10_smooth",
+    "path": "runs/L_noise10_smooth/checkpoints/best.pt",
+    "bytes": 44768644,
+    "sha256": "9ae4fe8908e61c895a07b5cefa965fdfe272630866b695def5751121e133150b"
+  },
+  {
+    "run_id": "L_noise10_smooth",
+    "path": "runs/L_noise10_smooth/checkpoints/last.pt",
+    "bytes": 89511684,
+    "sha256": "26053e021faa68377d0697ea0df6ae95ccdcf6e4b242aad0f2e36271f46555cf"
+  },
+  {
+    "run_id": "L_noise20_ce",
+    "path": "runs/L_noise20_ce/checkpoints/best.pt",
+    "bytes": 44768580,
+    "sha256": "53b9378f8c0a397e36f09eb52e26a5777760642bd0d784fc37669d94e7210a43"
+  },
+  {
+    "run_id": "L_noise20_ce",
+    "path": "runs/L_noise20_ce/checkpoints/last.pt",
+    "bytes": 89511620,
+    "sha256": "fd03fed2af356413f3139bf1e922b7d73d31d00f959430e9c0c847e0f5443ba3"
+  },
+  {
+    "run_id": "L_noise20_cutmix",
+    "path": "runs/L_noise20_cutmix/checkpoints/best.pt",
+    "bytes": 44768644,
+    "sha256": "afaddef05202dbc1214930d82eaf721c03910cdc0481265d849eb351b6d1aed1"
+  },
+  {
+    "run_id": "L_noise20_cutmix",
+    "path": "runs/L_noise20_cutmix/checkpoints/last.pt",
+    "bytes": 89511684,
+    "sha256": "bafffe9e322fcda30c94cc620f40b8a0626c7a45980d294da0f5b451d3f40960"
+  },
+  {
+    "run_id": "L_noise20_earlystop",
+    "path": "runs/L_noise20_earlystop/checkpoints/best.pt",
+    "bytes": 44768644,
+    "sha256": "9bbc1c83b96ffb16c4e06df05328530113c8a6aa0f844ded5e3fe86f549def45"
+  },
+  {
+    "run_id": "L_noise20_earlystop",
+    "path": "runs/L_noise20_earlystop/checkpoints/last.pt",
+    "bytes": 89511620,
+    "sha256": "488b5410a17c6823c1d9190a8f4e97d66459b9d20cde5f78c74cfcfc24b9f58e"
+  },
+  {
+    "run_id": "L_noise20_smooth",
+    "path": "runs/L_noise20_smooth/checkpoints/best.pt",
+    "bytes": 44768644,
+    "sha256": "d78fc882b7d2cc799c8b3cd4cd75bec0541320686961a57b23d5bc470858df6c"
+  },
+  {
+    "run_id": "L_noise20_smooth",
+    "path": "runs/L_noise20_smooth/checkpoints/last.pt",
+    "bytes": 89511684,
+    "sha256": "535a705fff710fed74184c460bb2d08d164ee905fc599aad4b8780fcf00ff203"
+  },
+  {
+    "run_id": "P00_cpu_pipeline",
+    "path": "runs/P00_cpu_pipeline/checkpoints/best.pt",
+    "bytes": 4613997,
+    "sha256": "6ce6ef7db8940a6e1674f5147ea714de53eb70e9a1bd67181363d0a917d63bcd"
+  },
+  {
+    "run_id": "P00_cpu_pipeline",
+    "path": "runs/P00_cpu_pipeline/checkpoints/last.pt",
+    "bytes": 9228847,
+    "sha256": "e71f9aac159521e3d820d5afcb51b28181adab4ace230a5e3ccccafbbfd9986e"
+  },
+  {
+    "run_id": "P10_cnn_cuda",
+    "path": "runs/P10_cnn_cuda/checkpoints/best.pt",
+    "bytes": 4614054,
+    "sha256": "f639b98bc3bd596171655c6c58ed913d9f8cc2bf1ffc3b6fd8ba2f32628d8a39"
+  },
+  {
+    "run_id": "P10_cnn_cuda",
+    "path": "runs/P10_cnn_cuda/checkpoints/last.pt",
+    "bytes": 9229858,
+    "sha256": "f85d554daa63ed5108614e8592267965cf5314351d8809e277fe8e890cc390cf"
+  },
+  {
+    "run_id": "P11_resnet18_cuda",
+    "path": "runs/P11_resnet18_cuda/checkpoints/best.pt",
+    "bytes": 44768580,
+    "sha256": "470ae2c03d242263c73cf181f7be5f4bcae0fdef390d61d56a0f8c16d9461a9d"
+  },
+  {
+    "run_id": "P11_resnet18_cuda",
+    "path": "runs/P11_resnet18_cuda/checkpoints/last.pt",
+    "bytes": 89494468,
+    "sha256": "2219fd340757f5480979ac034fc28bc231e03d134e7937f01bbf07364cb230d0"
+  },
+  {
+    "run_id": "P12_mobilenet_cuda",
+    "path": "runs/P12_mobilenet_cuda/checkpoints/best.pt",
+    "bytes": 6235810,
+    "sha256": "5555ef0dbbc9b345d7563ea4045317d57fa558edf9ae977e649e12543c9bea42"
+  },
+  {
+    "run_id": "P12_mobilenet_cuda",
+    "path": "runs/P12_mobilenet_cuda/checkpoints/last.pt",
+    "bytes": 12397714,
+    "sha256": "3332590d6e7b4593c2a979e44bcc27c2d3db8f3198602223948d547d465d0f45"
+  },
+  {
+    "run_id": "P20_parallel_resnet_seed46",
+    "path": "runs/P20_parallel_resnet_seed46/checkpoints/best.pt",
+    "bytes": 44768580,
+    "sha256": "d6ca8ed51526d3141c377a45d4ea0099a1be472248f550fb64fc22bf1722c74a"
+  },
+  {
+    "run_id": "P20_parallel_resnet_seed46",
+    "path": "runs/P20_parallel_resnet_seed46/checkpoints/last.pt",
+    "bytes": 89494532,
+    "sha256": "8c2a87229e69177b48941ba54277811273c67e8c5fe36bac3e0356e97c309409"
+  },
+  {
+    "run_id": "P20_parallel_resnet_seed47",
+    "path": "runs/P20_parallel_resnet_seed47/checkpoints/best.pt",
+    "bytes": 44768580,
+    "sha256": "5aaab5fd01d73e4c6452f616df3d1217c43a087baf89f1816479b55ea2a3f259"
+  },
+  {
+    "run_id": "P20_parallel_resnet_seed47",
+    "path": "runs/P20_parallel_resnet_seed47/checkpoints/last.pt",
+    "bytes": 89494596,
+    "sha256": "0d7c4648e7fcfb76fbab6a2800c4c2309ce283f8cb6e82f96e3937e24e1d00b9"
+  },
+  {
+    "run_id": "R_baseline_seed43",
+    "path": "runs/R_baseline_seed43/checkpoints/best.pt",
+    "bytes": 44768580,
+    "sha256": "2eb5c426e5e7462dcb5f81c778f4cba7b1ff4fea0b08e6cc0cd163b290bd30f2"
+  },
+  {
+    "run_id": "R_baseline_seed43",
+    "path": "runs/R_baseline_seed43/checkpoints/last.pt",
+    "bytes": 89547396,
+    "sha256": "6e76be28b756ee4337e38cf40ece09540d8f60747b8fcdace5a6d0476306b633"
+  },
+  {
+    "run_id": "R_baseline_seed44",
+    "path": "runs/R_baseline_seed44/checkpoints/best.pt",
+    "bytes": 44768580,
+    "sha256": "1b5ad3b37cf46ade238672639da007bcece1abf4663e80996e06ae9706946765"
+  },
+  {
+    "run_id": "R_baseline_seed44",
+    "path": "runs/R_baseline_seed44/checkpoints/last.pt",
+    "bytes": 89547460,
+    "sha256": "358599e8d26ddb63196fe65d85f08aa3031f985510b595477e4525ab6a1651a9"
+  },
+  {
+    "run_id": "R_baseline_seed45",
+    "path": "runs/R_baseline_seed45/checkpoints/best.pt",
+    "bytes": 44768580,
+    "sha256": "faa75f2edd70815567498463fbfe7417cfe1df6e1c326b55b1d04d0648bdaa97"
+  },
+  {
+    "run_id": "R_baseline_seed45",
+    "path": "runs/R_baseline_seed45/checkpoints/last.pt",
+    "bytes": 89547460,
+    "sha256": "2150f225d5a23a1cb99192746038fb57495f50a7cb5663d6a5b86b8fd01b763f"
+  },
+  {
+    "run_id": "R_final_seed43",
+    "path": "runs/R_final_seed43/checkpoints/best.pt",
+    "bytes": 45141308,
+    "sha256": "ba0055a839886ba83807f6693cdda3b26d3afca957d4f4284320de63172b628d"
+  },
+  {
+    "run_id": "R_final_seed43",
+    "path": "runs/R_final_seed43/checkpoints/last.pt",
+    "bytes": 135430794,
+    "sha256": "f8045a486a0ed4a1f95ecf82fb277d4a96138f80edc62f21a4c743278cdbff62"
+  },
+  {
+    "run_id": "R_final_seed44",
+    "path": "runs/R_final_seed44/checkpoints/best.pt",
+    "bytes": 45141308,
+    "sha256": "76f0de57b1ebbda27b5b5f0638b64bedf0a5b1d65e5b390070bb8b3db6ab6f88"
+  },
+  {
+    "run_id": "R_final_seed44",
+    "path": "runs/R_final_seed44/checkpoints/last.pt",
+    "bytes": 135430794,
+    "sha256": "51e24eda9d9568a1dec2b78b0f2c5e0618d9b324e08b003c42b89108240952d6"
+  },
+  {
+    "run_id": "R_final_seed45",
+    "path": "runs/R_final_seed45/checkpoints/best.pt",
+    "bytes": 45141308,
+    "sha256": "7e08cf094fa224c77bc4cc7fd24093ffe865519c60f60d98e921640b684d2f3a"
+  },
+  {
+    "run_id": "R_final_seed45",
+    "path": "runs/R_final_seed45/checkpoints/last.pt",
+    "bytes": 135430858,
+    "sha256": "614a1f7dde6c1a6afe26b36953df1fd047df43494bacd0b6a22e5784c96f7161"
+  },
+  {
+    "run_id": "M_time_baseline",
+    "path": "runs/M_time_baseline/checkpoints/best.pt",
+    "bytes": 44768644,
+    "sha256": "f8315ad33ac13af275ce2c32d3eca10444233d042c709b87b60b3380be1ba8f9"
+  },
+  {
+    "run_id": "M_time_baseline",
+    "path": "runs/M_time_baseline/checkpoints/last.pt",
+    "bytes": 89552132,
+    "sha256": "edab4116ea8891f6d2bdd1a91bf4a6020e55c3be10576536efc8166b09342b2b"
+  },
+  {
+    "run_id": "M_time_final",
+    "path": "runs/M_time_final/checkpoints/best.pt",
+    "bytes": 45141372,
+    "sha256": "d3d136bb3783285017badee9cf63e0c55057ebc4aad8eece8afa8f4537550155"
+  },
+  {
+    "run_id": "M_time_final",
+    "path": "runs/M_time_final/checkpoints/last.pt",
+    "bytes": 135394826,
+    "sha256": "5d8671fcb06a6d6a39ecb2c6553c5cd64b1a74f8db12414b76e918aec8f693fc"
+  }
+]

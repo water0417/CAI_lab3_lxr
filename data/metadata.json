@@ -1,0 +1,37 @@
+{
+  "source": "https://www.cs.toronto.edu/~kriz/cifar.html",
+  "split_seed": 20261201,
+  "classes": [
+    "airplane",
+    "automobile",
+    "bird",
+    "cat",
+    "deer",
+    "dog",
+    "frog",
+    "horse",
+    "ship",
+    "truck"
+  ],
+  "counts": {
+    "train": 45000,
+    "validation": 3000,
+    "calibration": 2000,
+    "test": 10000
+  },
+  "normalization": {
+    "mean": [
+      0.49145408700981463,
+      0.4823600855290036,
+      0.447083132914622
+    ],
+    "std": [
+      0.2469902975678704,
+      0.24338626751239176,
+      0.26146413249574346
+    ]
+  },
+  "dataset_sha256": "6841f390c724f4b8ab19dec104f6d0aba38ed8d224e334abb8b64105e2293fce",
+  "split_sha256": "bc3ad86f09efa400393edd7f166d4440e00193db271f3755a408450637a942da",
+  "test_policy": "No test metrics before freeze.json; no tuning on test."
+}

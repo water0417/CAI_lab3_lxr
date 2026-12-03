@@ -1,0 +1,4 @@
+﻿id,group,purpose,model,pretrained,image_size,attention,augmentation,loss,fraction,noise,imbalance,patience,seed,epochs,parameters,elapsed_seconds,validation_accuracy,test_accuracy,test_macro_f1,amortized_inference_ms,training_shared_gpu,concurrent_cuda_jobs_limit,config_source,summary_source
+A02_resnet,architecture,formal,resnet18,False,32,none,basic,ce,1.0,0.0,1.0,0,42,60,11173962,600.5762737430632,0.9416666666666667,0.9429,0.9428143952582138,0.019907602109014988,True,2,runs/A02_resnet/config.json,runs/A02_resnet/summary.json
+B_cbam,attention,formal,resnet18,False,32,cbam,basic,ce,1.0,0.0,1.0,0,42,60,11263826,1172.320639271289,0.9486666666666667,0.9442,0.9441318753963884,0.038599129766225815,True,2,runs/B_cbam/config.json,runs/B_cbam/summary.json
+B_se,attention,formal,resnet18,False,32,se,basic,ce,1.0,0.0,1.0,0,42,60,11263042,880.2641649860889,0.946,0.9497,0.9496450920676889,0.028109963750466704,True,2,runs/B_se/config.json,runs/B_se/summary.json

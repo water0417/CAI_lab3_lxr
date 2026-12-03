@@ -1,0 +1,25 @@
+﻿layer,type,output_shape,parameters
+features.0,Conv2d,"[2, 64, 32, 32]",1728
+features.1,BatchNorm2d,"[2, 64, 32, 32]",128
+features.2,ReLU,"[2, 64, 32, 32]",0
+features.3,Conv2d,"[2, 64, 32, 32]",36864
+features.4,BatchNorm2d,"[2, 64, 32, 32]",128
+features.5,ReLU,"[2, 64, 32, 32]",0
+features.6,MaxPool2d,"[2, 64, 16, 16]",0
+features.7,Conv2d,"[2, 128, 16, 16]",73728
+features.8,BatchNorm2d,"[2, 128, 16, 16]",256
+features.9,ReLU,"[2, 128, 16, 16]",0
+features.10,Conv2d,"[2, 128, 16, 16]",147456
+features.11,BatchNorm2d,"[2, 128, 16, 16]",256
+features.12,ReLU,"[2, 128, 16, 16]",0
+features.13,MaxPool2d,"[2, 128, 8, 8]",0
+features.14,Conv2d,"[2, 256, 8, 8]",294912
+features.15,BatchNorm2d,"[2, 256, 8, 8]",512
+features.16,ReLU,"[2, 256, 8, 8]",0
+features.17,Conv2d,"[2, 256, 8, 8]",589824
+features.18,BatchNorm2d,"[2, 256, 8, 8]",512
+features.19,ReLU,"[2, 256, 8, 8]",0
+features.20,MaxPool2d,"[2, 256, 4, 4]",0
+pool,AdaptiveAvgPool2d,"[2, 256, 1, 1]",0
+classifier.0,Dropout,"[2, 256]",0
+classifier.1,Linear,"[2, 10]",2570

@@ -1,0 +1,19 @@
+{
+  "scope": "synthetic engineering integration only; not CIFAR-10 performance",
+  "checks": {
+    "train_artifacts": true,
+    "matched_cam_preserves_requested_order": true,
+    "test_artifacts": true,
+    "analysis_artifacts": true,
+    "gradcam_full_gradient_shape": true,
+    "gradcam_saved_weights_reconstruct": true,
+    "gradcam_saved_cam_reconstruct": true,
+    "statistics": true,
+    "replot_from_saved_arrays": true,
+    "matched_cam_replot": true,
+    "calibration_preserves_argmax": true,
+    "prediction_source_alignment": true,
+    "report_incremental_results": true
+  },
+  "all_passed": true
+}

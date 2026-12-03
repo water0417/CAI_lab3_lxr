@@ -1,0 +1,30 @@
+[
+  {
+    "a": "F00_baseline",
+    "b": "G_ce_loss",
+    "accuracy_difference_b_minus_a": 0.001,
+    "paired_bootstrap_95_ci": [
+      -0.003,
+      0.0052
+    ],
+    "a_only_correct": 195,
+    "b_only_correct": 205,
+    "mcnemar_exact_p": 0.65276459770667,
+    "interpretation": "Conditional on these trained checkpoints; does not include training-seed uncertainty.",
+    "mcnemar_holm_p": 0.65276459770667
+  },
+  {
+    "a": "I_student_standalone",
+    "b": "I_student_kd",
+    "accuracy_difference_b_minus_a": 0.0184,
+    "paired_bootstrap_95_ci": [
+      0.0127,
+      0.0241
+    ],
+    "a_only_correct": 362,
+    "b_only_correct": 546,
+    "mcnemar_exact_p": 1.1056009377126837e-09,
+    "interpretation": "Conditional on these trained checkpoints; does not include training-seed uncertainty.",
+    "mcnemar_holm_p": 2.2112018754253674e-09
+  }
+]

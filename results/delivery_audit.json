@@ -1,0 +1,10 @@
+{
+  "all_passed": true,
+  "formal_runs": 65,
+  "covered_requirements": 23,
+  "local_report_links_checked": 24,
+  "checkpoint_files": 150,
+  "local_checkpoint_bytes": 9480622224,
+  "local_checkpoint_sha_recomputed": true,
+  "issues": []
+}

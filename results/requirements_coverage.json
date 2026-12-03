@@ -1,0 +1,117 @@
+[
+  {
+    "requirement": "自定义CNN与完整训练",
+    "complete": true,
+    "evidence": "runs/A01_cnn/config.json;history.csv;model_structure.csv"
+  },
+  {
+    "requirement": "训练/验证/校准划分",
+    "complete": true,
+    "evidence": "data/split_manifest.csv;metadata.json"
+  },
+  {
+    "requirement": "独立测试总准确率",
+    "complete": true,
+    "evidence": "runs/<final>/test_metrics.json"
+  },
+  {
+    "requirement": "Loss/Accuracy曲线",
+    "complete": true,
+    "evidence": "runs/A01_cnn/history.csv;figures/"
+  },
+  {
+    "requirement": "混淆矩阵与每类测试准确率",
+    "complete": true,
+    "evidence": "runs/<final>/figures/test_confusion.csv;test_per_class.csv"
+  },
+  {
+    "requirement": "误分类与Grad-CAM",
+    "complete": true,
+    "evidence": "runs/<final>/explanations/"
+  },
+  {
+    "requirement": "架构对比",
+    "complete": true,
+    "evidence": "A01_cnn;A02_resnet;A03_mobile"
+  },
+  {
+    "requirement": "预训练微调",
+    "complete": true,
+    "evidence": "A04/A05/A06/A07配置与结果"
+  },
+  {
+    "requirement": "注意力",
+    "complete": true,
+    "evidence": "B_se;B_cbam"
+  },
+  {
+    "requirement": "调度与早停",
+    "complete": true,
+    "evidence": "E_constant;E_warmup;E_earlystop"
+  },
+  {
+    "requirement": "增强对比",
+    "complete": true,
+    "evidence": "C系列"
+  },
+  {
+    "requirement": "损失改进",
+    "complete": true,
+    "evidence": "D_smooth;D_focal"
+  },
+  {
+    "requirement": "README与复现记录",
+    "complete": true,
+    "evidence": "README.md;results/verification.json;source_snapshots/"
+  },
+  {
+    "requirement": "完整组合与逐项消融",
+    "complete": true,
+    "evidence": "F00/F01/F02与G系列"
+  },
+  {
+    "requirement": "短预算超参数搜索",
+    "complete": true,
+    "evidence": "H系列；20轮候选与完整确认分开报告"
+  },
+  {
+    "requirement": "知识蒸馏",
+    "complete": true,
+    "evidence": "I_student_standalone;I_student_kd"
+  },
+  {
+    "requirement": "TTA与概率集成",
+    "complete": true,
+    "evidence": "freeze.json;results/ensemble/"
+  },
+  {
+    "requirement": "独立校准与拒识",
+    "complete": true,
+    "evidence": "temperature.json;test_calibrated_predictions.npz;risk_coverage.csv"
+  },
+  {
+    "requirement": "扰动鲁棒性",
+    "complete": true,
+    "evidence": "robustness.csv;各条件逐样本预测"
+  },
+  {
+    "requirement": "数据量、长尾、标签噪声专题",
+    "complete": true,
+    "evidence": "J/K/L系列；固定验证与测试划分"
+  },
+  {
+    "requirement": "三独立种子与配对统计",
+    "complete": true,
+    "evidence": "seed_statistics.csv;seed_paired_differences.csv;paired_statistics.json"
+  },
+  {
+    "requirement": "同时间预算与独占推理计时",
+    "complete": true,
+    "evidence": "M系列;predictor_timing_raw.csv"
+  },
+  {
+    "requirement": "最终预测与哈希审计",
+    "complete": true,
+    "evidence": "final_integrity_audit.json;final_integrity_audit.csv"
+  }
+]

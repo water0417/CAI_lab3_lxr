@@ -1,0 +1,92 @@
+{
+  "environment": {
+    "recorded_at": "2026-12-01T23:39:53.280069+08:00",
+    "python": "3.10.8 (main, Nov 24 2022, 14:13:03) [GCC 11.2.0]",
+    "platform": "Linux-5.15.0-78-generic-x86_64-with-glibc2.35",
+    "cpu": "x86_64",
+    "logical_cpus": 128,
+    "torch": "2.1.2+cu118",
+    "torchvision": "0.16.2+cu118",
+    "numpy": "1.26.4",
+    "cuda_build": "11.8",
+    "cuda_available": true,
+    "cuda_devices": [
+      "NVIDIA GeForce RTX 4090"
+    ]
+  },
+  "complete": true,
+  "records": [
+    {
+      "model": "cnn",
+      "device": "cuda",
+      "amp": false,
+      "batch_size": 128,
+      "median_train_step_seconds": 0.007898456882685423,
+      "images_per_second": 16205.697125548004,
+      "estimated_train_only_seconds_45000": 2.776801247819094,
+      "peak_cuda_memory_bytes": 317371904,
+      "status": "ok",
+      "note": "Synthetic benchmark; excludes augmentation, validation, I/O; no accuracy claim"
+    },
+    {
+      "model": "cnn",
+      "device": "cuda",
+      "amp": true,
+      "batch_size": 128,
+      "median_train_step_seconds": 0.009515199344605207,
+      "images_per_second": 13452.161679888673,
+      "estimated_train_only_seconds_45000": 3.3451872695877682,
+      "peak_cuda_memory_bytes": 191652352,
+      "status": "ok",
+      "note": "Synthetic benchmark; excludes augmentation, validation, I/O; no accuracy claim"
+    },
+    {
+      "model": "resnet18",
+      "device": "cuda",
+      "amp": false,
+      "batch_size": 128,
+      "median_train_step_seconds": 0.022240786347538233,
+      "images_per_second": 5755.192195089268,
+      "estimated_train_only_seconds_45000": 7.81902645030641,
+      "peak_cuda_memory_bytes": 699785728,
+      "status": "ok",
+      "note": "Synthetic benchmark; excludes augmentation, validation, I/O; no accuracy claim"
+    },
+    {
+      "model": "resnet18",
+      "device": "cuda",
+      "amp": true,
+      "batch_size": 128,
+      "median_train_step_seconds": 0.024687917437404394,
+      "images_per_second": 5184.722458852224,
+      "estimated_train_only_seconds_45000": 8.679345974087482,
+      "peak_cuda_memory_bytes": 487860224,
+      "status": "ok",
+      "note": "Synthetic benchmark; excludes augmentation, validation, I/O; no accuracy claim"
+    },
+    {
+      "model": "mobilenet",
+      "device": "cuda",
+      "amp": false,
+      "batch_size": 128,
+      "median_train_step_seconds": 0.04135407507419586,
+      "images_per_second": 3095.2209611833273,
+      "estimated_train_only_seconds_45000": 14.538542018271983,
+      "peak_cuda_memory_bytes": 413564416,
+      "status": "ok",
+      "note": "Synthetic benchmark; excludes augmentation, validation, I/O; no accuracy claim"
+    },
+    {
+      "model": "mobilenet",
+      "device": "cuda",
+      "amp": true,
+      "batch_size": 128,
+      "median_train_step_seconds": 0.04766251891851425,
+      "images_per_second": 2685.548370173929,
+      "estimated_train_only_seconds_45000": 16.756354307290167,
+      "peak_cuda_memory_bytes": 256440832,
+      "status": "ok",
+      "note": "Synthetic benchmark; excludes augmentation, validation, I/O; no accuracy claim"
+    }
+  ]
+}

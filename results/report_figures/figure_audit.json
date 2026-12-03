@@ -1,0 +1,11 @@
+{
+  "all_passed": true,
+  "figures": 7,
+  "formats": [
+    "png",
+    "svg"
+  ],
+  "plot_data_csv": 7,
+  "all_report_links_exist": true,
+  "training_unchanged": true
+}

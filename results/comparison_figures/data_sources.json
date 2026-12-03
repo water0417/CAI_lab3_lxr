@@ -1,0 +1,108 @@
+{
+  "architecture": {
+    "data": "architecture_data.csv",
+    "source_table": "../comparison_data.csv",
+    "note": "Validation is selection data; test only after freeze. Shared-GPU observed times do not measure isolated model speed. Exclusive inference/timed experiments are separate."
+  },
+  "attention": {
+    "data": "attention_data.csv",
+    "source_table": "../comparison_data.csv",
+    "note": "Validation is selection data; test only after freeze. Shared-GPU observed times do not measure isolated model speed. Exclusive inference/timed experiments are separate."
+  },
+  "augmentation": {
+    "data": "augmentation_data.csv",
+    "source_table": "../comparison_data.csv",
+    "note": "Validation is selection data; test only after freeze. Shared-GPU observed times do not measure isolated model speed. Exclusive inference/timed experiments are separate."
+  },
+  "augmentation_strength": {
+    "data": "augmentation_strength_data.csv",
+    "source_table": "../comparison_data.csv",
+    "note": "Validation is selection data; test only after freeze. Shared-GPU observed times do not measure isolated model speed. Exclusive inference/timed experiments are separate."
+  },
+  "data_efficiency": {
+    "data": "data_efficiency_data.csv",
+    "source_table": "../comparison_data.csv",
+    "note": "Validation is selection data; test only after freeze. Shared-GPU observed times do not measure isolated model speed. Exclusive inference/timed experiments are separate."
+  },
+  "earlystop": {
+    "data": "earlystop_data.csv",
+    "source_table": "../comparison_data.csv",
+    "note": "Validation is selection data; test only after freeze. Shared-GPU observed times do not measure isolated model speed. Exclusive inference/timed experiments are separate."
+  },
+  "ema": {
+    "data": "ema_data.csv",
+    "source_table": "../comparison_data.csv",
+    "note": "Validation is selection data; test only after freeze. Shared-GPU observed times do not measure isolated model speed. Exclusive inference/timed experiments are separate."
+  },
+  "hpo": {
+    "data": "hpo_data.csv",
+    "source_table": "../comparison_data.csv",
+    "note": "Validation is selection data; test only after freeze. Shared-GPU observed times do not measure isolated model speed. Exclusive inference/timed experiments are separate."
+  },
+  "interaction": {
+    "data": "interaction_data.csv",
+    "source_table": "../comparison_data.csv",
+    "note": "Validation is selection data; test only after freeze. Shared-GPU observed times do not measure isolated model speed. Exclusive inference/timed experiments are separate."
+  },
+  "label_noise": {
+    "data": "label_noise_data.csv",
+    "source_table": "../comparison_data.csv",
+    "note": "Validation is selection data; test only after freeze. Shared-GPU observed times do not measure isolated model speed. Exclusive inference/timed experiments are separate."
+  },
+  "longtail": {
+    "data": "longtail_data.csv",
+    "source_table": "../comparison_data.csv",
+    "note": "Validation is selection data; test only after freeze. Shared-GPU observed times do not measure isolated model speed. Exclusive inference/timed experiments are separate."
+  },
+  "loss": {
+    "data": "loss_data.csv",
+    "source_table": "../comparison_data.csv",
+    "note": "Validation is selection data; test only after freeze. Shared-GPU observed times do not measure isolated model speed. Exclusive inference/timed experiments are separate."
+  },
+  "precision": {
+    "data": "precision_data.csv",
+    "source_table": "../comparison_data.csv",
+    "note": "Validation is selection data; test only after freeze. Shared-GPU observed times do not measure isolated model speed. Exclusive inference/timed experiments are separate."
+  },
+  "schedule": {
+    "data": "schedule_data.csv",
+    "source_table": "../comparison_data.csv",
+    "note": "Validation is selection data; test only after freeze. Shared-GPU observed times do not measure isolated model speed. Exclusive inference/timed experiments are separate."
+  },
+  "transfer": {
+    "data": "transfer_data.csv",
+    "source_table": "../comparison_data.csv",
+    "note": "Validation is selection data; test only after freeze. Shared-GPU observed times do not measure isolated model speed. Exclusive inference/timed experiments are separate."
+  },
+  "data_efficiency_curves": {
+    "data": "data_efficiency_curve_data.csv"
+  },
+  "label_noise_curves": {
+    "data": "label_noise_curve_data.csv"
+  },
+  "confirm": {
+    "data": "confirm_data.csv",
+    "source_table": "../comparison_data.csv",
+    "note": "Validation is selection data; test only after freeze. Shared-GPU observed times do not measure isolated model speed. Exclusive inference/timed experiments are separate."
+  },
+  "ablation": {
+    "data": "ablation_data.csv",
+    "source_table": "../comparison_data.csv",
+    "note": "Validation is selection data; test only after freeze. Shared-GPU observed times do not measure isolated model speed. Exclusive inference/timed experiments are separate."
+  },
+  "distillation": {
+    "data": "distillation_data.csv",
+    "source_table": "../comparison_data.csv",
+    "note": "Validation is selection data; test only after freeze. Shared-GPU observed times do not measure isolated model speed. Exclusive inference/timed experiments are separate."
+  },
+  "repeat": {
+    "data": "repeat_data.csv",
+    "source_table": "../comparison_data.csv",
+    "note": "Validation is selection data; test only after freeze. Shared-GPU observed times do not measure isolated model speed. Exclusive inference/timed experiments are separate."
+  },
+  "wall_clock": {
+    "data": "wall_clock_data.csv",
+    "source_table": "../comparison_data.csv",
+    "note": "Validation is selection data; test only after freeze. Shared-GPU observed times do not measure isolated model speed. Exclusive inference/timed experiments are separate."
+  }
+}

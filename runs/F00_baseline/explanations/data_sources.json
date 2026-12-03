@@ -1,0 +1,10 @@
+{
+  "data": "gradcam_data.npz",
+  "indices": "sample_manifest.csv",
+  "selection": "first six correct, six most confident wrong; display examples, not random error-rate estimate",
+  "cam_target": "predicted class",
+  "layer": "BasicBlock",
+  "gradient_precision": "FP32; target class is the saved evaluation prediction",
+  "saved_arrays": "all activation channels, full feature gradients, spatially pooled gradient weights, pre-ReLU CAMs, normalized resized heatmaps",
+  "scope": "qualitative explanation; no causal claim"
+}

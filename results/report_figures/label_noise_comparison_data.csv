@@ -1,0 +1,10 @@
+﻿id,method,noise_percent,test_accuracy_percent
+A02_resnet,CE,0,94.28999999999999
+L_noise10_ce,CE,10,89.94
+L_noise20_ce,CE,20,87.17
+D_smooth,标签平滑,0,94.49
+L_noise10_smooth,标签平滑,10,90.35
+L_noise20_smooth,标签平滑,20,87.37
+C_basic_cutmix,CutMix,0,95.1
+L_noise10_cutmix,CutMix,10,93.86
+L_noise20_cutmix,CutMix,20,92.57

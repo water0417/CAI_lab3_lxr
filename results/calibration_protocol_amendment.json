@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-02T18:17:22.608034+08:00",
+  "reason": "Validation-only evidence: KD increases accuracy but worsens ECE and NLL; matched temperature scaling added for both students before any official test",
+  "models": [
+    "I_student_standalone",
+    "I_student_kd"
+  ],
+  "validation": {
+    "I_student_standalone": {
+      "accuracy": 0.8873333333333333,
+      "ece": 0.01792536564177671,
+      "nll": 0.35425555475713844
+    },
+    "I_student_kd": {
+      "accuracy": 0.8983333333333333,
+      "ece": 0.0719095912357617,
+      "nll": 0.45472586402437065
+    }
+  },
+  "calibration_samples": 2000,
+  "training_and_selection_unchanged": true
+}

@@ -1,0 +1,11 @@
+{
+  "all_passed": true,
+  "formal_runs": 65,
+  "test_samples_per_run": 10000,
+  "prediction_alignment": true,
+  "metrics_recomputed": true,
+  "calibration_preserves_argmax": true,
+  "ensemble_probability_recomputed": true,
+  "config_and_checkpoint_hashes": true,
+  "source": "Frozen stored predictions; no new training or test-driven selection"
+}

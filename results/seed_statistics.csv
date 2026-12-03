@@ -1,0 +1,3 @@
+﻿model,seeds,mean_accuracy,sample_std,training_seed_mean_ci_lower,training_seed_mean_ci_upper,note
+baseline,"43,44,45",0.9516666666666667,0.0010016652800877762,0.9491783921698805,0.9541549411634528,t interval across three training seeds; small-n estimate; separate from test-sample bootstrap
+final,"43,44,45",0.9535333333333332,0.002112660250332098,0.9482851943334324,0.9587814723332341,t interval across three training seeds; small-n estimate; separate from test-sample bootstrap

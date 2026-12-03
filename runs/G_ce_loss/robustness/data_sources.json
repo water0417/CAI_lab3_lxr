@@ -1,0 +1,30 @@
+{
+  "figure": "robustness_curves",
+  "data": "robustness.csv",
+  "raw_predictions": "*_predictions.npz",
+  "examples": "corruption_examples.npz",
+  "corruptions": {
+    "gaussian_noise": [
+      0.03,
+      0.06,
+      0.1
+    ],
+    "blur": [
+      0.5,
+      1.0,
+      1.5
+    ],
+    "brightness": [
+      0.8,
+      0.6,
+      0.4
+    ],
+    "contrast": [
+      0.8,
+      0.6,
+      0.4
+    ]
+  },
+  "seed": 20261201,
+  "note": "Custom deterministic corruptions; do not claim this is CIFAR-10-C."
+}

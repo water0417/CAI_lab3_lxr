@@ -1,0 +1,4 @@
+{
+  "training_samples": "sample_grid_data.npz",
+  "balance": "../../data/class_counts.csv"
+}

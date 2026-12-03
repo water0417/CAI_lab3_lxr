@@ -1,0 +1,16 @@
+{
+  "recorded_at": "2026-12-01T11:48:54.333044+08:00",
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "cpu": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "logical_cpus": 22,
+  "torch": "2.12.0+cpu",
+  "torchvision": "0.27.0+cpu",
+  "numpy": "2.3.3",
+  "cuda_build": null,
+  "cuda_available": false,
+  "cuda_devices": [],
+  "device": "cpu",
+  "split_sha256": "bc3ad86f09efa400393edd7f166d4440e00193db271f3755a408450637a942da",
+  "config_sha256": "1d0f07ba100f841cafe290566ccc47d8464c749b594870b894446c3d0264a954"
+}

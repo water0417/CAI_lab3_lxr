@@ -1,0 +1,17 @@
+{
+  "candidate_pool": [
+    "F00_baseline",
+    "F01_best_single",
+    "F02_combination",
+    "G_basic_augmentation",
+    "G_ce_loss",
+    "G_constant_lr",
+    "G_no_attention",
+    "G_no_ema"
+  ],
+  "selection_data": "validation only; no test metrics",
+  "selection_time": "after all initial-combination ablations, before independent final-seed runs",
+  "keep": "all original runs, original pending configurations and original final-selection record",
+  "rule": "highest validation accuracy; ties: parameters, augmentation operations, EMA, loss complexity, ID",
+  "rationale": "Use ablation feedback to refine the combination; small validation differences require independent confirmation"
+}

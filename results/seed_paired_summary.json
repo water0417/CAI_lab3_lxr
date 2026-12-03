@@ -1,0 +1,14 @@
+{
+  "seeds": [
+    43,
+    44,
+    45
+  ],
+  "mean_difference": 0.0018666666666666831,
+  "sample_sd": 0.0029871948937645705,
+  "training_seed_difference_t95_ci": [
+    -0.005553936821189949,
+    0.009287270154523315
+  ],
+  "interpretation": "Small-n descriptive t interval across training seeds, conditional on the fixed test set; separate from paired test-sample bootstrap."
+}

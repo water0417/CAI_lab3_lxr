@@ -1,0 +1,22 @@
+{
+  "recorded_at": "2026-12-02T06:32:54.591088+08:00",
+  "python": "3.10.8 (main, Nov 24 2022, 14:13:03) [GCC 11.2.0]",
+  "platform": "Linux-5.15.0-78-generic-x86_64-with-glibc2.35",
+  "cpu": "x86_64",
+  "logical_cpus": 128,
+  "torch": "2.1.2+cu118",
+  "torchvision": "0.16.2+cu118",
+  "numpy": "1.26.4",
+  "cuda_build": "11.8",
+  "cuda_available": true,
+  "cuda_devices": [
+    "NVIDIA GeForce RTX 4090"
+  ],
+  "device": "cuda",
+  "split_sha256": "bc3ad86f09efa400393edd7f166d4440e00193db271f3755a408450637a942da",
+  "config_sha256": "b6d98907f15e0d22c59adebec9a073f6c7a92463fbe2051c02f143b61aad9514",
+  "source_sha256": "36df4c922624c80c4017165fbb5b8b135fb52eeb370afc420322b307547a7ea8",
+  "dataset_sha256": "6841f390c724f4b8ab19dec104f6d0aba38ed8d224e334abb8b64105e2293fce",
+  "concurrent_cuda_jobs_limit": 2,
+  "shared_gpu_training": true
+}

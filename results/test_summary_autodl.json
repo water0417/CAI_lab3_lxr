@@ -1,0 +1,8 @@
+{
+  "tests_run": 12,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "all_passed": true,
+  "scope": "CPU integrity checks on CUDA host;real CUDA pilots separately archived"
+}

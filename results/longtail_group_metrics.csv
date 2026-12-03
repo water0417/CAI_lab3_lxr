@@ -1,0 +1,4 @@
+﻿id,evaluation_split,macro_f1,head_mean_recall,tail_mean_recall,head_classes,tail_classes
+K_longtail_ce,测试,0.7677652238993584,0.9316666666666666,0.623,airplane;automobile;bird,truck;ship;horse
+K_longtail_focal,测试,0.7408555069930485,0.9196666666666666,0.5913333333333333,airplane;automobile;bird,truck;ship;horse
+K_longtail_weighted,测试,0.6913092216316187,0.7946666666666666,0.6333333333333333,airplane;automobile;bird,truck;ship;horse

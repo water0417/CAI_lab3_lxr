@@ -1,0 +1,12 @@
+{
+  "dataset": "synthetic random images/labels, engineering verification only",
+  "device": "cpu",
+  "comparison": "uninterrupted2epochs vs interrupted1+resumed1",
+  "model_state_exact_equal": true,
+  "ema_state_exact_equal": true,
+  "scheduler_equal": true,
+  "rng_equal": true,
+  "lr_equal": true,
+  "history_metrics_exact_equal": true,
+  "all_passed": true
+}

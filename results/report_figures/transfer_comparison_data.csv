@@ -1,0 +1,7 @@
+﻿id,setting,test_accuracy_percent
+A04_transfer_scratch_32,随机初始化,82.08
+A04_transfer_scratch_96,随机初始化,84.25
+A06_mobile_transfer_scratch,随机初始化,73.24000000000001
+A05_transfer_pretrained_32,ImageNet预训练,94.71000000000001
+A05_transfer_pretrained_96,ImageNet预训练,94.74000000000001
+A07_mobile_pretrained,ImageNet预训练,85.07000000000001

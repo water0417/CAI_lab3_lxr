@@ -1,0 +1,10 @@
+{
+  "members": [
+    "G_ce_loss",
+    "F02_combination",
+    "F01_best_single",
+    "F00_baseline"
+  ],
+  "selection_basis": "validation only",
+  "weights": "equal"
+}

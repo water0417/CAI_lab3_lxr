@@ -1,0 +1,7 @@
+﻿id,augmentation,validation_percent,test_percent
+C_none,无增强,88.0,88.06
+A02_resnet,基础增强,94.16666666666667,94.28999999999999
+C_basic_erasing,随机擦除,95.1,94.93
+C_basic_randaugment,RandAugment,95.56666666666666,94.78
+C_basic_mixup,Mixup,94.66666666666667,95.00999999999999
+C_basic_cutmix,CutMix,95.19999999999999,95.1

@@ -1,0 +1,26 @@
+{
+  "files": {
+    "lab3/__init__.py": "0bed7b5c9f6f5b58b9f696e1197dc2a5ccd452d2d4ff426a05f6294eb0c0324a",
+    "lab3/analysis.py": "6788410cf2f4931c7d97df34c5c61ad51cc1c125981ffa41b6d40e9356333e35",
+    "lab3/audit_data.py": "9b29025d5e81bd605a1048eb08779f5e7b070ee358b351a06744fb28706fadee",
+    "lab3/cli.py": "17cc424da9dfe2f3c258131d87e963b61783741315e80ad394b16ba3c49054ad",
+    "lab3/common.py": "15436515ee49e827aa6c9127e2224246365c504ffc54ff8ba40fc46af3a59e54",
+    "lab3/compare.py": "0135485af8db6b40e81d42cb455995b9e6b2e92f10da40a395e3e96ca0948258",
+    "lab3/data.py": "954ed94b370352ac35fdc9c83fafab687f948ad733e592f52d6d15639fbb22dd",
+    "lab3/evaluate.py": "5abed8b75ba5eaeb33ec826b7eb0cba260a13561849cf918d6dd91097f815b2e",
+    "lab3/metrics.py": "73938f4c1e5840575ccaa6eefe0b17abe5b15e9fb92291ddc96dae0536b4028c",
+    "lab3/models.py": "f1e2b40bb34bb357d1804d137f4a65f1ecfe82e5e4cf8e7f00640fc66897f7f6",
+    "lab3/plan.py": "c72f3bcafa1164ba4a5eeb8fb6293b61c135b9923b673e6e916e450512d16d17",
+    "lab3/plot.py": "6c18bc5dd07de03359b7403b5c043b60290554337ff73dd71b0710690ca8e900",
+    "lab3/prepare.py": "b1115bbf7e7255326e2a1e631e432fd0f46bda76dd83baacffd117e565c00a6c",
+    "lab3/report.py": "ddcc401c00cb528077b3c0b11d9dba9aca6985110d3dede5ef2218112f35c6c7",
+    "lab3/report_sections.py": "8793b5622353d9fbed59b0eaf8d987e0a21f63243c90b33568be23ca292ad2f0",
+    "lab3/report_synthesis.py": "8e4a5a13b08ef7b87f308ee821c1012a33df4b96c13c8222561d80d0e7768b1c",
+    "lab3/select.py": "7843ecb2b7c05b1bd900948570311dbb62c5e474908b0fb68fdc683f5db2a766",
+    "lab3/train.py": "221affb2156b1cacb1a34c3bb383c5d584491cbef90d18439221fe94bfce96c0",
+    "lab3/verify.py": "86c514f66039f42519d2c84182e364b236de992c77aaf73f24d6d2bbcf12a10a",
+    "requirements.txt": "338c91d85f0eb8f3bb06c229fa46d4a812b18a7bbba0ad9bf6a0318d7d0e3098"
+  },
+  "combined_sha256": "5a6f5fb2ca7e886d0f46913291632a18228b22eafbaa9e786e6ea71049f33102",
+  "training_sha256": "30cd0c5c8d72a47825ef8598d3de0359e890e1e0d145e545415f7e681700e51f"
+}

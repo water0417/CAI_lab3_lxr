@@ -1,0 +1,7 @@
+﻿member_a,member_b,split,disagreement_rate,both_wrong_rate,a_only_correct,b_only_correct
+G_ce_loss,F02_combination,test,0.0393,0.0291,157,177
+G_ce_loss,F01_best_single,test,0.0471,0.027,220,198
+G_ce_loss,F00_baseline,test,0.0458,0.0273,205,195
+F02_combination,F01_best_single,test,0.0464,0.026,230,188
+F02_combination,F00_baseline,test,0.0466,0.0257,221,191
+F01_best_single,F00_baseline,test,0.0476,0.0272,206,218

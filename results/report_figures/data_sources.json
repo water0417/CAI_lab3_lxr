@@ -1,0 +1,53 @@
+{
+  "transfer_comparison": {
+    "sources": [
+      "results/comparison_data.csv"
+    ],
+    "plot_data": "transfer_comparison_data.csv",
+    "script": "scripts/plot_report_extensions.py"
+  },
+  "augmentation_validation_test": {
+    "sources": [
+      "results/comparison_data.csv"
+    ],
+    "plot_data": "augmentation_validation_test_data.csv",
+    "script": "scripts/plot_report_extensions.py"
+  },
+  "ablation_differences": {
+    "sources": [
+      "results/comparison_data.csv"
+    ],
+    "plot_data": "ablation_differences_data.csv",
+    "script": "scripts/plot_report_extensions.py"
+  },
+  "paired_error_changes": {
+    "sources": [
+      "results/final_baseline_error_overlap.csv"
+    ],
+    "plot_data": "paired_error_changes_data.csv",
+    "script": "scripts/plot_report_extensions.py"
+  },
+  "robustness_comparison": {
+    "sources": [
+      "runs/F00_baseline/robustness/robustness.csv",
+      "runs/G_ce_loss/robustness/robustness.csv"
+    ],
+    "plot_data": "robustness_comparison_data.csv",
+    "script": "scripts/plot_report_extensions.py"
+  },
+  "label_noise_comparison": {
+    "sources": [
+      "results/comparison_data.csv"
+    ],
+    "plot_data": "label_noise_comparison_data.csv",
+    "script": "scripts/plot_report_extensions.py"
+  },
+  "independent_seed_pairs": {
+    "sources": [
+      "results/seed_paired_differences.csv",
+      "results/seed_paired_summary.json"
+    ],
+    "plot_data": "independent_seed_pairs_data.csv",
+    "script": "scripts/plot_report_extensions.py"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "jobs": [
+    {
+      "id": "P20_parallel_resnet_seed46",
+      "elapsed_seconds": 32.709190748631954
+    },
+    {
+      "id": "P20_parallel_resnet_seed47",
+      "elapsed_seconds": 33.018460332416
+    }
+  ],
+  "total_wall_seconds": 41.79767962638289,
+  "epochs_completed": 6,
+  "gpu_job_limit": 2,
+  "note": "Shared-GPU times cannot establish isolated model efficiency."
+}

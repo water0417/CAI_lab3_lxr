@@ -1,0 +1,6 @@
+{
+  "scope": "synthetic saturated-confidence precision check; no official test accessed",
+  "passed": true,
+  "curve_aurc": 0.32352082321703063,
+  "metric_aurc": 0.32352082321703063
+}

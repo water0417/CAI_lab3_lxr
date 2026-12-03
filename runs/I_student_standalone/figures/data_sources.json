@@ -1,0 +1,30 @@
+{
+  "training_curves": {
+    "input": "../history.csv",
+    "note": "Training objective may differ from validation NLL; mixed-label training accuracy is target mass."
+  },
+  "validation": {
+    "input": "../validation_predictions.npz",
+    "fields": [
+      "logits",
+      "labels",
+      "source_indices"
+    ]
+  },
+  "test": {
+    "input": "../test_predictions.npz",
+    "fields": [
+      "logits",
+      "labels",
+      "source_indices"
+    ]
+  },
+  "test_calibrated": {
+    "input": "../test_calibrated_predictions.npz",
+    "fields": [
+      "logits",
+      "labels",
+      "source_indices"
+    ]
+  }
+}

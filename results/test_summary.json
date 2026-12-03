@@ -1,0 +1,9 @@
+{
+  "command": "python -m unittest discover -s tests -v",
+  "tests_run": 12,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "all_passed": true,
+  "scope": "data/loss/model/augmentation/report/gate/plot invariants; CUDA pilots and remote tests archived separately"
+}

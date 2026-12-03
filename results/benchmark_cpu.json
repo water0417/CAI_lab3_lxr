@@ -1,0 +1,54 @@
+{
+  "environment": {
+    "recorded_at": "2026-12-01T11:44:54.663659+08:00",
+    "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "cpu": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+    "logical_cpus": 22,
+    "torch": "2.12.0+cpu",
+    "torchvision": "0.27.0+cpu",
+    "numpy": "2.3.3",
+    "cuda_build": null,
+    "cuda_available": false,
+    "cuda_devices": []
+  },
+  "complete": true,
+  "records": [
+    {
+      "model": "cnn",
+      "device": "cpu",
+      "amp": false,
+      "batch_size": 32,
+      "median_train_step_seconds": 0.17268419999163598,
+      "images_per_second": 185.30936820826648,
+      "estimated_train_only_seconds_45000": 242.8371562382381,
+      "peak_cuda_memory_bytes": null,
+      "status": "ok",
+      "note": "Synthetic benchmark; excludes augmentation, validation, I/O; no accuracy claim"
+    },
+    {
+      "model": "resnet18",
+      "device": "cpu",
+      "amp": false,
+      "batch_size": 32,
+      "median_train_step_seconds": 0.6035299999639392,
+      "images_per_second": 53.021390820525895,
+      "estimated_train_only_seconds_45000": 848.7140624492895,
+      "peak_cuda_memory_bytes": null,
+      "status": "ok",
+      "note": "Synthetic benchmark; excludes augmentation, validation, I/O; no accuracy claim"
+    },
+    {
+      "model": "mobilenet",
+      "device": "cpu",
+      "amp": false,
+      "batch_size": 32,
+      "median_train_step_seconds": 0.08009579998906702,
+      "images_per_second": 399.5215729709668,
+      "estimated_train_only_seconds_45000": 112.6347187346255,
+      "peak_cuda_memory_bytes": null,
+      "status": "ok",
+      "note": "Synthetic benchmark; excludes augmentation, validation, I/O; no accuracy claim"
+    }
+  ]
+}

@@ -1,0 +1,451 @@
+{
+  "experiments": [
+    {
+      "id": "G_basic_augmentation",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/ablation/G_basic_augmentation.json"
+    },
+    {
+      "id": "G_ce_loss",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/ablation/G_ce_loss.json"
+    },
+    {
+      "id": "G_constant_lr",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/ablation/G_constant_lr.json"
+    },
+    {
+      "id": "G_no_attention",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/ablation/G_no_attention.json"
+    },
+    {
+      "id": "G_no_ema",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/ablation/G_no_ema.json"
+    },
+    {
+      "id": "F00_baseline",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/confirm/F00_baseline.json"
+    },
+    {
+      "id": "F01_best_single",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/confirm/F01_best_single.json"
+    },
+    {
+      "id": "F02_combination",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/confirm/F02_combination.json"
+    },
+    {
+      "id": "I_student_kd",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/distillation/I_student_kd.json"
+    },
+    {
+      "id": "I_student_standalone",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/distillation/I_student_standalone.json"
+    },
+    {
+      "id": "P10_cnn_cuda",
+      "purpose": "pilot",
+      "state": "completed",
+      "config": "configs/gpu_preflight/P10_cnn_cuda.json"
+    },
+    {
+      "id": "P11_resnet18_cuda",
+      "purpose": "pilot",
+      "state": "completed",
+      "config": "configs/gpu_preflight/P11_resnet18_cuda.json"
+    },
+    {
+      "id": "P12_mobilenet_cuda",
+      "purpose": "pilot",
+      "state": "completed",
+      "config": "configs/gpu_preflight/P12_mobilenet_cuda.json"
+    },
+    {
+      "id": "P20_parallel_resnet_seed46",
+      "purpose": "pilot",
+      "state": "completed",
+      "config": "configs/gpu_preflight/P20_parallel_resnet_seed46.json"
+    },
+    {
+      "id": "P20_parallel_resnet_seed47",
+      "purpose": "pilot",
+      "state": "completed",
+      "config": "configs/gpu_preflight/P20_parallel_resnet_seed47.json"
+    },
+    {
+      "id": "R_baseline_seed43",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/repeat/R_baseline_seed43.json"
+    },
+    {
+      "id": "R_baseline_seed44",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/repeat/R_baseline_seed44.json"
+    },
+    {
+      "id": "R_baseline_seed45",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/repeat/R_baseline_seed45.json"
+    },
+    {
+      "id": "R_final_seed43",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/repeat/R_final_seed43.json"
+    },
+    {
+      "id": "R_final_seed44",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/repeat/R_final_seed44.json"
+    },
+    {
+      "id": "R_final_seed45",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/repeat/R_final_seed45.json"
+    },
+    {
+      "id": "A01_cnn",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/A01_cnn.json"
+    },
+    {
+      "id": "A02_resnet",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/A02_resnet.json"
+    },
+    {
+      "id": "A03_mobile",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/A03_mobile.json"
+    },
+    {
+      "id": "A04_transfer_scratch_32",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/A04_transfer_scratch_32.json"
+    },
+    {
+      "id": "A04_transfer_scratch_96",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/A04_transfer_scratch_96.json"
+    },
+    {
+      "id": "A05_transfer_pretrained_32",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/A05_transfer_pretrained_32.json"
+    },
+    {
+      "id": "A05_transfer_pretrained_96",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/A05_transfer_pretrained_96.json"
+    },
+    {
+      "id": "A06_mobile_transfer_scratch",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/A06_mobile_transfer_scratch.json"
+    },
+    {
+      "id": "A07_mobile_pretrained",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/A07_mobile_pretrained.json"
+    },
+    {
+      "id": "B_cbam",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/B_cbam.json"
+    },
+    {
+      "id": "B_se",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/B_se.json"
+    },
+    {
+      "id": "C_basic_cutmix",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/C_basic_cutmix.json"
+    },
+    {
+      "id": "C_basic_erasing",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/C_basic_erasing.json"
+    },
+    {
+      "id": "C_basic_mixup",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/C_basic_mixup.json"
+    },
+    {
+      "id": "C_basic_randaugment",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/C_basic_randaugment.json"
+    },
+    {
+      "id": "C_mixup_alpha04",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/C_mixup_alpha04.json"
+    },
+    {
+      "id": "C_none",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/C_none.json"
+    },
+    {
+      "id": "C_randaugment_m5",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/C_randaugment_m5.json"
+    },
+    {
+      "id": "D_focal",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/D_focal.json"
+    },
+    {
+      "id": "D_smooth",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/D_smooth.json"
+    },
+    {
+      "id": "E_constant",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/E_constant.json"
+    },
+    {
+      "id": "E_earlystop",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/E_earlystop.json"
+    },
+    {
+      "id": "E_ema",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/E_ema.json"
+    },
+    {
+      "id": "E_fp32",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/E_fp32.json"
+    },
+    {
+      "id": "E_warmup",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/E_warmup.json"
+    },
+    {
+      "id": "F_cutmix_smooth",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/F_cutmix_smooth.json"
+    },
+    {
+      "id": "H_search_lr0.03_wd0.0001",
+      "purpose": "screening",
+      "state": "completed",
+      "config": "configs/screen/H_search_lr0.03_wd0.0001.json"
+    },
+    {
+      "id": "H_search_lr0.03_wd0.0005",
+      "purpose": "screening",
+      "state": "completed",
+      "config": "configs/screen/H_search_lr0.03_wd0.0005.json"
+    },
+    {
+      "id": "H_search_lr0.1_wd0.0001",
+      "purpose": "screening",
+      "state": "completed",
+      "config": "configs/screen/H_search_lr0.1_wd0.0001.json"
+    },
+    {
+      "id": "H_search_lr0.1_wd0.0005",
+      "purpose": "screening",
+      "state": "completed",
+      "config": "configs/screen/H_search_lr0.1_wd0.0005.json"
+    },
+    {
+      "id": "J_data_aug_10",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/J_data_aug_10.json"
+    },
+    {
+      "id": "J_data_aug_100",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/J_data_aug_100.json"
+    },
+    {
+      "id": "J_data_aug_25",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/J_data_aug_25.json"
+    },
+    {
+      "id": "J_data_aug_50",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/J_data_aug_50.json"
+    },
+    {
+      "id": "J_data_pretrained_10",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/J_data_pretrained_10.json"
+    },
+    {
+      "id": "J_data_pretrained_25",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/J_data_pretrained_25.json"
+    },
+    {
+      "id": "J_data_pretrained_50",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/J_data_pretrained_50.json"
+    },
+    {
+      "id": "J_data_scratch_10",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/J_data_scratch_10.json"
+    },
+    {
+      "id": "J_data_scratch_25",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/J_data_scratch_25.json"
+    },
+    {
+      "id": "J_data_scratch_50",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/J_data_scratch_50.json"
+    },
+    {
+      "id": "K_longtail_ce",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/K_longtail_ce.json"
+    },
+    {
+      "id": "K_longtail_focal",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/K_longtail_focal.json"
+    },
+    {
+      "id": "K_longtail_weighted",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/K_longtail_weighted.json"
+    },
+    {
+      "id": "L_noise10_ce",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/L_noise10_ce.json"
+    },
+    {
+      "id": "L_noise10_cutmix",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/L_noise10_cutmix.json"
+    },
+    {
+      "id": "L_noise10_earlystop",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/L_noise10_earlystop.json"
+    },
+    {
+      "id": "L_noise10_smooth",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/L_noise10_smooth.json"
+    },
+    {
+      "id": "L_noise20_ce",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/L_noise20_ce.json"
+    },
+    {
+      "id": "L_noise20_cutmix",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/L_noise20_cutmix.json"
+    },
+    {
+      "id": "L_noise20_earlystop",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/L_noise20_earlystop.json"
+    },
+    {
+      "id": "L_noise20_smooth",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/screen/L_noise20_smooth.json"
+    },
+    {
+      "id": "M_time_baseline",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/wall_clock/M_time_baseline.json"
+    },
+    {
+      "id": "M_time_final",
+      "purpose": "formal",
+      "state": "completed",
+      "config": "configs/wall_clock/M_time_final.json"
+    }
+  ],
+  "formal_completed": 65,
+  "engineering_or_screening_completed": 10,
+  "test_frozen": true
+}

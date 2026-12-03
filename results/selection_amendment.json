@@ -1,0 +1,71 @@
+{
+  "basis": "validation only; all candidates trained 180 epochs with seed42",
+  "reason": "Use ablation feedback before independent-seed confirmation; no test metrics accessed",
+  "candidate_ids": [
+    "F00_baseline",
+    "F01_best_single",
+    "F02_combination",
+    "G_basic_augmentation",
+    "G_ce_loss",
+    "G_constant_lr",
+    "G_no_attention",
+    "G_no_ema"
+  ],
+  "initial_combination": "F02_combination",
+  "ablation_reference": "F02_combination",
+  "selected_run": "G_ce_loss",
+  "validation_accuracy": 0.96,
+  "tie_break": "fewer parameters, fewer extra augmentation operations, no EMA, CE, lexical ID",
+  "original_selection_preserved": "results/initial_final_selection.json",
+  "pending_configs_revised": [
+    "configs/repeat/R_final_seed43.json",
+    "configs/repeat/R_final_seed44.json",
+    "configs/repeat/R_final_seed45.json",
+    "configs/distillation/I_student_standalone.json",
+    "configs/distillation/I_student_kd.json",
+    "configs/wall_clock/M_time_final.json"
+  ],
+  "candidate_results": [
+    {
+      "id": "G_ce_loss",
+      "validation_accuracy": 0.96,
+      "parameters": 11263826
+    },
+    {
+      "id": "F02_combination",
+      "validation_accuracy": 0.9586666666666667,
+      "parameters": 11263826
+    },
+    {
+      "id": "G_no_attention",
+      "validation_accuracy": 0.958,
+      "parameters": 11173962
+    },
+    {
+      "id": "G_no_ema",
+      "validation_accuracy": 0.958,
+      "parameters": 11263826
+    },
+    {
+      "id": "F01_best_single",
+      "validation_accuracy": 0.9573333333333334,
+      "parameters": 11173962
+    },
+    {
+      "id": "G_constant_lr",
+      "validation_accuracy": 0.9556666666666667,
+      "parameters": 11263826
+    },
+    {
+      "id": "F00_baseline",
+      "validation_accuracy": 0.954,
+      "parameters": 11173962
+    },
+    {
+      "id": "G_basic_augmentation",
+      "validation_accuracy": 0.9486666666666667,
+      "parameters": 11263826
+    }
+  ],
+  "uncertainty": "Small validation gains are exploratory; independent seeds43/44/45 confirm final-vs-baseline, not every module effect"
+}

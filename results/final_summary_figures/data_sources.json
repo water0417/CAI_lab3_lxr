@@ -1,0 +1,11 @@
+{
+  "accuracy_latency": {
+    "input": "../predictor_timing.csv",
+    "raw_repetitions": "../predictor_timing_raw.csv",
+    "scope": "Exclusive GPU; preprocessing,H2D,all members,TTA,fusion included; batch128 is amortized latency."
+  },
+  "independent_seeds": {
+    "input": "../seed_statistics.csv",
+    "error_bars": "sample SD across seeds43/44/45, not test bootstrap CI"
+  }
+}

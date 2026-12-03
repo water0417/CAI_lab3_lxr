@@ -1,0 +1,2 @@
+# Preserve archived bytes: frozen SHA-256 values include original line endings.
+* -text

@@ -1,0 +1,6 @@
+﻿id,parameters,best_checkpoint_bytes,resume_checkpoint_bytes
+A01_cnn,1148874,4614054,9246946
+F00_baseline,11173962,44768580,89547460
+G_ce_loss,11263826,45141308,135430794
+I_student_standalone,1528106,6235874,12450706
+I_student_kd,1528106,6236002,12450834

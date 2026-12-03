@@ -1,0 +1,11 @@
+﻿class,accuracy,support
+airplane,0.833,1000
+automobile,0.913,1000
+bird,0.638,1000
+cat,0.582,1000
+deer,0.698,1000
+dog,0.583,1000
+frog,0.746,1000
+horse,0.632,1000
+ship,0.633,1000
+truck,0.635,1000
